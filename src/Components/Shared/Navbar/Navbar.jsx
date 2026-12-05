@@ -74,6 +74,16 @@ const NavBar = () => {
             </li>
             <li>
                 <NavLink 
+                    to="/blog" 
+                    className={({ isActive }) => 
+                        `hover:text-purple-400 transition-colors duration-200 ${isActive ? 'text-purple-400 border-b-2 border-purple-400' : ''}`
+                    }
+                >
+                    Blog
+                </NavLink>
+            </li>
+            <li>
+                <NavLink 
                     to="/send-percel" 
                     className={({ isActive }) => 
                         `hover:text-purple-400 transition-colors duration-200 ${isActive ? 'text-purple-400 border-b-2 border-purple-400' : ''}`
@@ -93,16 +103,7 @@ const NavBar = () => {
                     Be a Rider
                 </NavLink>
             </li>
-            <li>
-                <NavLink 
-                    to="/blog" 
-                    className={({ isActive }) => 
-                        `hover:text-purple-400 transition-colors duration-200 ${isActive ? 'text-purple-400 border-b-2 border-purple-400' : ''}`
-                    }
-                >
-                    Blog
-                </NavLink>
-            </li>
+            
             <li>
                 <NavLink 
                     to="/contact" 
