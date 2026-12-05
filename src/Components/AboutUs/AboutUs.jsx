@@ -16,8 +16,7 @@ import {
   Target,
   Eye,
   Github,
-  Linkedin,
-  Facebook,
+  Linkedin, 
   Globe2,
   ArrowUpRight,
   ArrowRight,
@@ -35,7 +34,15 @@ import {
   X,
 } from "lucide-react";
 
+import {
+  FaFacebookF,  FaGithub,
+  FaLinkedinIn,
+  FaGlobe,
+} from "react-icons/fa";
+
 import Mojahid from "../../../src/assets/assets/Group_Member/Mojahid.jpeg";
+import Chaiuching from "../../../src/assets/assets/Group_Member/Chaiuching.jpeg";
+import Ananta from "../../../src/assets/assets/Group_Member/Ananta.jpeg";
 
 const projectInfo = {
   name: "Zap Shift",
@@ -50,26 +57,26 @@ const personalLinks = [
   {
     name: "GitHub",
     url: "https://github.com/mojahidmamu",
-    icon: Github,
+    icon: FaGithub,
     color: "hover:bg-slate-800 hover:text-white",
   },
   {
     name: "LinkedIn",
     // Replace this with your actual LinkedIn profile URL.
     url: "https://www.linkedin.com/in/your-linkedin-profile/",
-    icon: Linkedin,
+    icon: FaLinkedinIn,
     color: "hover:bg-blue-600 hover:text-white",
   },
   {
     name: "Facebook",
     url: "https://www.facebook.com/abdullah.all.mojahid.2024",
-    icon: Facebook,
+    icon: FaFacebookF,
     color: "hover:bg-blue-500 hover:text-white",
   },
   {
     name: "Portfolio",
     url: "https://portfolio-website-roan-kappa-72.vercel.app/",
-    icon: Globe2,
+    icon: FaGlobe,
     color: "hover:bg-cyan-600 hover:text-white",
   },
 ];
@@ -229,7 +236,7 @@ const teamMembers = [
       "Content & Copywriting",
     ],
     initials: "CM",
-    image: "",
+    image: Chaiuching,
     isLeader: false,
     icon: Presentation,
     accent: "from-amber-500 to-orange-400",
@@ -259,7 +266,7 @@ const teamMembers = [
       "Business Research",
     ],
     initials: "AC",
-    image: "",
+    image: Ananta,
     isLeader: false,
     icon: Search,
     accent: "from-cyan-500 to-blue-400",
