@@ -9,29 +9,19 @@ import {
   Clock3,
   Users,
   Truck,
-  MapPin,
-  Globe,
+  MapPin, 
   HeartHandshake,
   TrendingUp,
   Target,
-  Eye,
-  Github,
-  Linkedin, 
-  Globe2,
+  Eye, 
   ArrowUpRight,
-  ArrowRight,
-  Package,
-  CheckCircle2,
+  ArrowRight, 
   Sparkles,
-  Code2,
-  Palette,
-  ClipboardCheck,
-  Lightbulb,
+  Code2, 
   FileText,
   Presentation,
   Megaphone,
-  Search,
-  X,
+  Search, 
 } from "lucide-react";
 
 import {
@@ -62,8 +52,7 @@ const personalLinks = [
   },
   {
     name: "LinkedIn",
-    // Replace this with your actual LinkedIn profile URL.
-    url: "https://www.linkedin.com/in/your-linkedin-profile/",
+    url: "https://www.linkedin.com/in/abdullah-all-mojahid-a8a57b329/",
     icon: FaLinkedinIn,
     color: "hover:bg-blue-600 hover:text-white",
   },
@@ -188,7 +177,8 @@ const teamMembers = [
     responsibilities: [
       "Lead Developer",
       "UI/UX & Design Coordinator",
-      "QA & Testing Coordinator",
+      "QA & Testing Coordinator", 
+      " Researcher", 
     ],
     initials: "AM",
     image: Mojahid,
@@ -247,7 +237,7 @@ const teamMembers = [
     name: "Kabita Chakma",
     role: "Digital Marketing Specialist",
     responsibilities: [
-      "Digital Marketing",
+      "Digital Marketing ",
       "Sales & Promotion",
     ],
     initials: "KC",
@@ -260,7 +250,7 @@ const teamMembers = [
   },
   {
     name: "Ananta Chakma",
-    role: "Business Analyst & Researcher",
+    role: "Requirement & Business Analyst",
     responsibilities: [
       "Requirement Analysis",
       "Business Research",
