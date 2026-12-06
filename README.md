@@ -425,12 +425,12 @@ License details will be added according to the project's distribution and usage 
 
 ---
 
-\<p align="center">
-&#x20; \<strong>Zap Shift — Making Online Shopping Simple & Convenient.\</strong>
-&#x20; \<br />
-&#x20; Built with ❤️ by Team SIX_ZERO
-\</p>
+<p align="center">
+&#x20; <strong>Zap Shift — Making Online Shopping Simple & Convenient.</strong>
+&#x20; <br />
+&#x20; Built with ❤️ by Team SIX_ZERO (ABDULLAH ALL MOJAHID)
+</p>
 
-\<p align="center">
+<p align="center">
 &#x20; ⭐ If you like our project, consider giving this repository a star!
-\</p>
+</p>
