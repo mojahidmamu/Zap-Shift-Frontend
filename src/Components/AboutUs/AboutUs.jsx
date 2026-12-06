@@ -30,6 +30,7 @@ import Chaiuching from "../../../src/assets/assets/Group_Member/Chaiuching.jpeg"
 import Ananta from "../../../src/assets/assets/Group_Member/Ananta.jpeg";
 import Kabita from "../../../src/assets/assets/Group_Member/Kabita.jpeg";
 import Manoch from "../../../src/assets/assets/Group_Member/Manoch.jpeg";
+import Iktiar from "../../../src/assets/assets/Group_Member/Iktiar.jpeg";
 
 const projectInfo = {
   name: "Zap Shift",
@@ -184,7 +185,7 @@ const teamMembers = [
     role: "Project Manager & Technical Lead",
     responsibilities: ["Project Management", "Technical Coordination"],
     initials: "IC",
-    image: "",
+    image: Iktiar,
     isLeader: false,
     icon: Code2,
     accent: "from-violet-500 to-purple-400",
