@@ -1,4 +1,3 @@
-
 import React from "react";
 import { Link } from "react-router";
 import { motion, useReducedMotion } from "framer-motion";
@@ -9,30 +8,28 @@ import {
   Clock3,
   Users,
   Truck,
-  MapPin, 
+  MapPin,
   HeartHandshake,
   TrendingUp,
   Target,
-  Eye, 
+  Eye,
   ArrowUpRight,
-  ArrowRight, 
+  ArrowRight,
   Sparkles,
-  Code2, 
+  Code2,
   FileText,
   Presentation,
   Megaphone,
-  Search, 
+  Search,
 } from "lucide-react";
 
-import {
-  FaFacebookF,  FaGithub,
-  FaLinkedinIn,
-  FaGlobe,
-} from "react-icons/fa";
+import { FaFacebookF, FaGithub, FaLinkedinIn, FaGlobe } from "react-icons/fa";
 
 import Mojahid from "../../../src/assets/assets/Group_Member/Mojahid.jpeg";
 import Chaiuching from "../../../src/assets/assets/Group_Member/Chaiuching.jpeg";
 import Ananta from "../../../src/assets/assets/Group_Member/Ananta.jpeg";
+import Kabita from "../../../src/assets/assets/Group_Member/Kabita.jpeg";
+import Manoch from "../../../src/assets/assets/Group_Member/Manoch.jpeg";
 
 const projectInfo = {
   name: "Zap Shift",
@@ -41,7 +38,6 @@ const projectInfo = {
   description:
     "A modern delivery-focused platform designed to make parcel management, delivery services, and customer experiences simpler and more convenient.",
 };
-
 
 const personalLinks = [
   {
@@ -69,7 +65,6 @@ const personalLinks = [
     color: "hover:bg-cyan-600 hover:text-white",
   },
 ];
-
 
 const projectHighlights = [
   {
@@ -145,27 +140,23 @@ const coreValues = [
   },
 ];
 
-
 const workingSteps = [
   {
     step: "01",
     title: "Book a Parcel",
-    description:
-      "Enter your pickup and delivery details through the platform.",
+    description: "Enter your pickup and delivery details through the platform.",
     icon: MapPin,
   },
   {
     step: "02",
     title: "Rider Assigned",
-    description:
-      "The delivery process is coordinated with an assigned rider.",
+    description: "The delivery process is coordinated with an assigned rider.",
     icon: Users,
   },
   {
     step: "03",
     title: "Fast Delivery",
-    description:
-      "Follow the parcel journey until it reaches its destination.",
+    description: "Follow the parcel journey until it reaches its destination.",
     icon: Truck,
   },
 ];
@@ -177,8 +168,8 @@ const teamMembers = [
     responsibilities: [
       "Lead Developer",
       "UI/UX & Design Coordinator",
-      "QA & Testing Coordinator", 
-      " Researcher", 
+      "QA & Testing Coordinator",
+      " Researcher",
     ],
     initials: "AM",
     image: Mojahid,
@@ -191,10 +182,7 @@ const teamMembers = [
   {
     name: "Iktiar Alim Chowdhury",
     role: "Project Manager & Technical Lead",
-    responsibilities: [
-      "Project Management",
-      "Technical Coordination",
-    ],
+    responsibilities: ["Project Management", "Technical Coordination"],
     initials: "IC",
     image: "",
     isLeader: false,
@@ -206,12 +194,9 @@ const teamMembers = [
   {
     name: "Manoch Chakma",
     role: "Documentation Manager",
-    responsibilities: [
-      "Documentation Management",
-      "Project Progress Tracking",
-    ],
+    responsibilities: ["Documentation Management", "Project Progress Tracking"],
     initials: "MC",
-    image: "",
+    image: Manoch,
     isLeader: false,
     icon: FileText,
     accent: "from-emerald-500 to-teal-400",
@@ -221,10 +206,7 @@ const teamMembers = [
   {
     name: "Chaiuching Marma",
     role: "Presentation Manager",
-    responsibilities: [
-      "Presentation Management",
-      "Content & Copywriting",
-    ],
+    responsibilities: ["Presentation Management", "Content & Copywriting"],
     initials: "CM",
     image: Chaiuching,
     isLeader: false,
@@ -236,12 +218,9 @@ const teamMembers = [
   {
     name: "Kabita Chakma",
     role: "Digital Marketing Specialist",
-    responsibilities: [
-      "Digital Marketing ",
-      "Sales & Promotion",
-    ],
+    responsibilities: ["Digital Marketing ", "Sales & Promotion"],
     initials: "KC",
-    image: "",
+    image: Kabita,
     isLeader: false,
     icon: Megaphone,
     accent: "from-pink-500 to-rose-400",
@@ -251,10 +230,7 @@ const teamMembers = [
   {
     name: "Ananta Chakma",
     role: "Requirement & Business Analyst",
-    responsibilities: [
-      "Requirement Analysis",
-      "Business Research",
-    ],
+    responsibilities: ["Requirement Analysis", "Business Research"],
     initials: "AC",
     image: Ananta,
     isLeader: false,
@@ -264,10 +240,6 @@ const teamMembers = [
       "Responsible for identifying project requirements, analyzing business needs, and conducting research.",
   },
 ];
-
-// ======================================================
-// ANIMATION VARIANTS
-// ======================================================
 
 const containerVariants = {
   hidden: {},
@@ -292,10 +264,6 @@ const fadeUpVariants = {
     },
   },
 };
-
-// ======================================================
-// REUSABLE SECTION HEADER
-// ======================================================
 
 const SectionHeader = ({ eyebrow, title, highlight, description }) => {
   return (
@@ -329,10 +297,6 @@ const SectionHeader = ({ eyebrow, title, highlight, description }) => {
   );
 };
 
-// ======================================================
-// TEAM MEMBER CARD
-// ======================================================
-
 const TeamMemberCard = ({ member, index, shouldReduceMotion }) => {
   const Icon = member.icon;
 
@@ -354,7 +318,6 @@ const TeamMemberCard = ({ member, index, shouldReduceMotion }) => {
 
       {/* Profile image / placeholder */}
       <div className="relative flex h-64 items-center justify-center overflow-hidden bg-gradient-to-br from-slate-800 to-slate-950 sm:h-60">
-
         {member.image ? (
           <img
             src={member.image}
@@ -395,7 +358,6 @@ const TeamMemberCard = ({ member, index, shouldReduceMotion }) => {
 
       {/* Member information */}
       <div className="relative p-6">
-
         <div className="mb-3 flex items-center gap-2">
           <div className="rounded-lg bg-blue-500/10 p-2 text-blue-400 transition-all duration-300 group-hover:bg-blue-500 group-hover:text-white">
             <Icon size={17} />
@@ -463,22 +425,12 @@ const TeamMemberCard = ({ member, index, shouldReduceMotion }) => {
   );
 };
 
-// ======================================================
-// MAIN ABOUT US COMPONENT
-// ======================================================
-
 const AboutUs = () => {
   const shouldReduceMotion = useReducedMotion();
 
   return (
     <main className="min-h-screen overflow-hidden bg-[#071426] font-sans">
-
-      {/* ==================================================
-          HERO SECTION
-      ================================================== */}
-
       <section className="relative isolate overflow-hidden bg-[#071426] px-4 py-24 sm:py-32">
-
         {/* Background decorations */}
         <div className="pointer-events-none absolute -left-40 top-0 -z-10 h-[450px] w-[450px] rounded-full bg-blue-600/20 blur-[140px]" />
 
@@ -502,11 +454,7 @@ const AboutUs = () => {
 
           {/* Project logo / icon */}
           <motion.div
-            animate={
-              shouldReduceMotion
-                ? undefined
-                : { y: [0, -8, 0] }
-            }
+            animate={shouldReduceMotion ? undefined : { y: [0, -8, 0] }}
             transition={{
               duration: 4,
               repeat: Infinity,
@@ -559,13 +507,8 @@ const AboutUs = () => {
         <div className="absolute bottom-0 left-0 h-20 w-full bg-gradient-to-t from-[#071426] to-transparent" />
       </section>
 
-      {/* ==================================================
-          PROJECT SNAPSHOT
-      ================================================== */}
-
       <section className="relative px-4 pb-10">
         <div className="mx-auto grid max-w-5xl grid-cols-1 gap-4 sm:grid-cols-3">
-
           {projectHighlights.map((item, index) => {
             const Icon = item.icon;
 
@@ -596,13 +539,8 @@ const AboutUs = () => {
         </div>
       </section>
 
-      {/* ==================================================
-          MISSION & VISION
-      ================================================== */}
-
       <section className="px-4 py-20">
         <div className="mx-auto max-w-6xl">
-
           <SectionHeader
             eyebrow="Our Purpose"
             title="Why We Are"
@@ -617,7 +555,11 @@ const AboutUs = () => {
               return (
                 <motion.article
                   key={item.title}
-                  initial={shouldReduceMotion ? false : { opacity: 0, x: index === 0 ? -30 : 30 }}
+                  initial={
+                    shouldReduceMotion
+                      ? false
+                      : { opacity: 0, x: index === 0 ? -30 : 30 }
+                  }
                   whileInView={{ opacity: 1, x: 0 }}
                   viewport={{ once: true }}
                   transition={{ duration: 0.6 }}
@@ -628,7 +570,9 @@ const AboutUs = () => {
                     {item.number}
                   </span>
 
-                  <div className={`mb-7 flex h-16 w-16 items-center justify-center rounded-2xl ${item.bg} ${item.color} transition-all duration-300 group-hover:scale-110 group-hover:rotate-3`}>
+                  <div
+                    className={`mb-7 flex h-16 w-16 items-center justify-center rounded-2xl ${item.bg} ${item.color} transition-all duration-300 group-hover:scale-110 group-hover:rotate-3`}
+                  >
                     <Icon size={32} />
                   </div>
 
@@ -648,13 +592,8 @@ const AboutUs = () => {
         </div>
       </section>
 
-      {/* ==================================================
-          CORE VALUES
-      ================================================== */}
-
       <section className="bg-[#0A192C] px-4 py-20">
         <div className="mx-auto max-w-6xl">
-
           <SectionHeader
             eyebrow="What Drives Us"
             title="Our Core"
@@ -679,7 +618,9 @@ const AboutUs = () => {
                   whileHover={shouldReduceMotion ? undefined : { y: -8 }}
                   className="group rounded-2xl border border-slate-800 bg-[#0D1B2E] p-7 text-center transition-all duration-300 hover:border-blue-500/40 hover:bg-[#11233B] hover:shadow-xl hover:shadow-blue-500/5"
                 >
-                  <div className={`mx-auto mb-6 flex h-16 w-16 items-center justify-center rounded-2xl ${value.bg} ${value.color} transition-all duration-500 group-hover:rotate-6 group-hover:scale-110`}>
+                  <div
+                    className={`mx-auto mb-6 flex h-16 w-16 items-center justify-center rounded-2xl ${value.bg} ${value.color} transition-all duration-500 group-hover:rotate-6 group-hover:scale-110`}
+                  >
                     <Icon size={30} />
                   </div>
 
@@ -697,13 +638,8 @@ const AboutUs = () => {
         </div>
       </section>
 
-      {/* ==================================================
-          HOW IT WORKS
-      ================================================== */}
-
       <section className="px-4 py-20">
         <div className="mx-auto max-w-6xl">
-
           <SectionHeader
             eyebrow="Simple Process"
             title="How It"
@@ -755,13 +691,8 @@ const AboutUs = () => {
         </div>
       </section>
 
-      {/* ==================================================
-          OUR TEAM
-      ================================================== */}
-
       <section id="our-team" className="bg-[#0A192C] px-4 py-20 sm:py-24">
         <div className="mx-auto max-w-7xl">
-
           <SectionHeader
             eyebrow="The People Behind The Project"
             title="Meet Team"
@@ -826,15 +757,12 @@ const AboutUs = () => {
             </p>
 
             <p className="mt-2 text-lg font-bold text-white">
-              One Team. One Vision. <span className="text-cyan-400">SIX_ZERO.</span>
+              One Team. One Vision.{" "}
+              <span className="text-cyan-400">SIX_ZERO.</span>
             </p>
           </div>
         </div>
       </section>
-
-      {/* ==================================================
-          FINAL CTA
-      ================================================== */}
 
       <section className="px-4 py-20">
         <motion.div
@@ -859,8 +787,8 @@ const AboutUs = () => {
             </h2>
 
             <p className="mx-auto mt-5 max-w-xl text-sm leading-8 text-blue-100/80 sm:text-base">
-              Explore our platform and discover a simpler,
-              more convenient way to manage deliveries.
+              Explore our platform and discover a simpler, more convenient way
+              to manage deliveries.
             </p>
 
             <div className="mt-8 flex flex-wrap justify-center gap-4">
@@ -884,15 +812,9 @@ const AboutUs = () => {
         </motion.div>
       </section>
 
-      {/* ==================================================
-          PERSONAL SOCIAL LINKS
-      ================================================== */}
-
       <footer className="border-t border-slate-800 bg-[#050F1D] px-4 py-12">
         <div className="mx-auto max-w-6xl">
-
           <div className="flex flex-col items-center justify-between gap-8 md:flex-row">
-
             {/* Brand */}
             <div className="text-center md:text-left">
               <h3 className="text-2xl font-black tracking-tight text-white">
@@ -924,9 +846,7 @@ const AboutUs = () => {
                       className="transition-transform duration-300 group-hover:scale-110"
                     />
 
-                    <span className="text-xs font-semibold">
-                      {social.name}
-                    </span>
+                    <span className="text-xs font-semibold">{social.name}</span>
                   </a>
                 );
               })}
@@ -935,8 +855,8 @@ const AboutUs = () => {
 
           <div className="mt-10 border-t border-slate-800 pt-7 text-center">
             <p className="text-xs leading-6 text-slate-500">
-              © {new Date().getFullYear()} Zap Shift · Team SIX_ZERO.
-              All rights reserved.
+              © {new Date().getFullYear()} Zap Shift · Team SIX_ZERO. All rights
+              reserved.
             </p>
 
             <p className="mt-2 text-xs text-slate-600">
